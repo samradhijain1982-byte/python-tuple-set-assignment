@@ -1,37 +1,23 @@
-# Question 1
-print("Q1: Repeat Tuple Three Times")
+output = ""
 
+output += "Q1: Repeat Tuple Three Times\n"
 t = (1, 2, 3)
-print(t * 3)
+output += str(t * 3) + "\n\n"
 
-# ---------------------------------
-
-# Question 2
-print("\nQ2: Join Three Tuples")
-
+output += "Q2: Join Three Tuples\n"
 t1 = (1, 2)
 t2 = (3, 4)
 t3 = (5, 6)
+output += str(t1 + t2 + t3) + "\n\n"
 
-print(t1 + t2 + t3)
-
-# ---------------------------------
-
-# Question 3
-print("\nQ3: Check Element Exists")
-
+output += "Q3: Check Element Exists\n"
 t = (10, 20, 30, 40)
-
 if 30 in t:
-    print("Element Found")
+    output += "Element Found\n\n"
 else:
-    print("Element Not Found")
+    output += "Element Not Found\n\n"
 
-# ---------------------------------
-
-# Question 4
-print("\nQ4: Total, Highest, Lowest")
-
+output += "Q4: Total, Highest, Lowest\n"
 t = (10, 5, 25, 8, 15)
 
 total = 0
@@ -47,15 +33,11 @@ for i in t:
     if i < lowest:
         lowest = i
 
-print("Total =", total)
-print("Highest =", highest)
-print("Lowest =", lowest)
+output += f"Total = {total}\n"
+output += f"Highest = {highest}\n"
+output += f"Lowest = {lowest}\n\n"
 
-# ---------------------------------
-
-# Question 5
-print("\nQ5: Values Greater Than 10")
-
+output += "Q5: Values Greater Than 10\n"
 n = (3, 14, 7, 22, 9, 41, 18, 5)
 
 result = ()
@@ -64,48 +46,33 @@ for i in n:
     if i > 10:
         result += (i,)
 
-print(result)
+output += str(result) + "\n\n"
 
-# ---------------------------------
-
-# Question 6
-print("\nQ6: Count Elements Without len()")
-
+output += "Q6: Count Elements Without len()\n"
 s = {"cat", "dog", "bird", "fish"}
 
 count = 0
-
 for i in s:
     count += 1
 
-print("Count =", count)
+output += f"Count = {count}\n\n"
 
-# ---------------------------------
-
-# Question 7
-print("\nQ7: Combine Two Sets")
-
+output += "Q7: Combine Two Sets\n"
 s1 = {1, 2, 3}
 s2 = {3, 4, 5}
 
-print(s1.union(s2))
+output += str(s1.union(s2)) + "\n\n"
 
-# ---------------------------------
-
-# Question 8
-print("\nQ8: Common Elements")
-
+output += "Q8: Common Elements\n"
 s1 = {1, 2, 3, 4}
 s2 = {3, 4, 5, 6}
 
-print(s1.intersection(s2))
+output += str(s1.intersection(s2)) + "\n\n"
 
-# ---------------------------------
+output += "Q9: Elements In Either Set\n"
+output += str(s1.union(s2)) + "\n"
 
-# Question 9
-print("\nQ9: Elements In Either Set")
+with open("output.txt", "w") as f:
+    f.write(output)
 
-s1 = {1, 2, 3, 4}
-s2 = {3, 4, 5, 6}
-
-print(s1.union(s2))
+print("Output saved to output.txt")

@@ -1,0 +1,28 @@
+Q1: Repeat Tuple Three Times
+(1, 2, 3, 1, 2, 3, 1, 2, 3)
+
+Q2: Join Three Tuples
+(1, 2, 3, 4, 5, 6)
+
+Q3: Check Element Exists
+Element Found
+
+Q4: Total, Highest, Lowest
+Total = 63
+Highest = 25
+Lowest = 5
+
+Q5: Values Greater Than 10
+(14, 22, 41, 18)
+
+Q6: Count Elements Without len()
+Count = 4
+
+Q7: Combine Two Sets
+{1, 2, 3, 4, 5}
+
+Q8: Common Elements
+{3, 4}
+
+Q9: Elements In Either Set
+{1, 2, 3, 4, 5, 6}
